@@ -6,9 +6,9 @@
 |--- | --- | --- | --- |
 | Tipo de livros | 2 - 5 |Escolha pessoal | 
 
-| Box Bronze | Box Prata | Box Esmeralda  | Alguma informação adicional? | 
+| Box Bronze | Box Prata | Box Esmeralda  | BOX DIAMANTE | 
 |--- | --- | --- | --- |
 | 2 livros + Brinde opcional | 3 livros + Brinde opcional |4 livros + Brinde opcional | 5 livros + Brinde | 
-|R$ 45 + frete | R$ 56 + Frete | R$ 68 + Frete | 
+|R$ 45 + frete | R$ 56 + Frete | R$ 68 + Frete | R$ 77 + FRETE GRATIS |
 
 
